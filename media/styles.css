@@ -1,0 +1,41 @@
+body {
+	margin: 10px;
+	font-family: sans-serif;
+}
+
+#controls {
+	display: grid;
+	grid-template-columns: 1fr 50px 60px;
+	gap: 6px;
+	max-height: 25vh;
+	overflow-y: auto;
+	margin-bottom: 8px;
+}
+
+#controls label {
+	font-size: 0.8em;
+	word-break: break-all;
+}
+
+#controls input {
+	width: 100%;
+	background: none;
+	border: none;
+	padding: 0;
+}
+
+#controls .hex {
+	font-family: monospace;
+	font-size: 0.8em;
+}
+
+button {
+	margin: 8px 0;
+	padding: 6px 12px;
+	cursor: pointer; }
+
+		#filter {
+			box-sizing: border-box;
+			font-size: 0.9em;
+		}
+	

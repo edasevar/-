@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="64" cy="64" r="58" fill="#000000" stroke="#f904cc" stroke-width="4"/>
+  
+  <!-- Color Palette Icon -->
+  <g transform="translate(32, 32)">
+    <!-- Main palette base -->
+    <ellipse cx="32" cy="32" rx="28" ry="20" fill="#1a1a1a" stroke="#f904cc" stroke-width="2"/>
+    
+    <!-- Color dots representing theme colors -->
+    <circle cx="20" cy="25" r="4" fill="#ff0080"/>
+    <circle cx="32" cy="22" r="4" fill="#00ff80"/>
+    <circle cx="44" cy="25" r="4" fill="#0013ea"/>
+    <circle cx="50" cy="35" r="4" fill="#e4f403"/>
+    <circle cx="44" cy="45" r="4" fill="#00ffff"/>
+    <circle cx="32" cy="48" r="4" fill="#ff00ff"/>
+    <circle cx="20" cy="45" r="4" fill="#da0000"/>
+    <circle cx="14" cy="35" r="4" fill="#00cc00"/>
+    
+    <!-- Center brush/editor icon -->
+    <circle cx="32" cy="35" r="6" fill="#f6fcfc" stroke="#f904cc" stroke-width="1"/>
+    <circle cx="32" cy="35" r="3" fill="#f904cc"/>
+  </g>
+  
+  <!-- VS Code brackets -->
+  <text x="20" y="100" font-family="monospace" font-size="24" fill="#f904cc" font-weight="bold">&lt;/&gt;</text>
+</svg>

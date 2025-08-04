@@ -1,33 +1,78 @@
 {
   "name": "theme-editor",
-  "version": "1.0.0",
-  "description": "",
+  "displayName": "VS Code Theme Editor",
+  "version": "1.1.0",
+  "description": "A comprehensive visual theme editor for VS Code with 1400+ customizable UI elements, live preview, and advanced color tools",
+  "publisher": "edasevar",
   "main": "./out/extension.js",
+  "icon": "media/icon.svg",
+  "engines": {
+    "vscode": "^1.102.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "theme",
+    "color",
+    "editor",
+    "customization",
+    "ui",
+    "visual",
+    "dark",
+    "light",
+    "syntax"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "vscode:prepublish": "npm run compile",
-    "compile": "tsc -p ./",
-    "watch": "tsc -w -p ./"
+    "compile": "tsc -p ./ && npm run build:webview",
+    "watch": "tsc -w -p ./",
+    "build:webview": "esbuild src/webview/index.tsx --bundle --outfile=media/bundle.js --minify --loader:.tsx=tsx --loader:.css=css --target=es2020",
+    "dev:webview": "esbuild src/webview/index.tsx --bundle --outfile=media/bundle.js --watch --sourcemap --loader:.tsx=tsx --loader:.css=css --target=es2020",
+    "lint": "echo 'Linting not configured yet'",
+    "format": "echo 'Formatting not configured yet'"
   },
   "activationEvents": [
-    "onCommand:theme-editor.open"
+    "*"
   ],
   "contributes": {
     "commands": [
       {
-        "command": "theme-editor.open",
-        "title": "Open Theme Editor"
+        "command": "themeEditor.open",
+        "title": "Open Theme Editor",
+        "category": "Theme Editor"
+      },
+      {
+        "command": "themeEditor.test",
+        "title": "Test Theme Editor",
+        "category": "Theme Editor"
       }
     ]
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "edasevar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edasevar/theme-editor"
+  },
+  "bugs": {
+    "url": "https://github.com/edasevar/theme-editor/issues"
+  },
+  "homepage": "https://github.com/edasevar/theme-editor#readme",
   "type": "commonjs",
   "devDependencies": {
     "@types/node": "^24.1.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
     "@types/vscode": "^1.102.0",
+    "esbuild": "^0.25.8",
     "typescript": "^5.9.2",
     "vscode": "^1.1.37"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
   }
 }
